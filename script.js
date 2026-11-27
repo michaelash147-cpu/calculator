@@ -57,13 +57,12 @@ divideBtn.addEventListener("click", ()=>{
 let equalsBtn = document.createElement("button");
 equalsBtn.textContent = "=";
 equalsBtn.addEventListener("click", ()=>{
-    if (operator == divide) {
-        if (Number(number2) === 0) {
+    if (operator == divide && Number(number2)===0) {
+         
             screen.textContent = "Error";
             number1 = undefined;
             number2 = undefined;
             operator = undefined;
-        }
     } else {
         screen.textContent = operate(Number(number1), operator, Number(number2));
         number1 = undefined;
